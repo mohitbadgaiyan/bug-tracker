@@ -8,7 +8,7 @@ pipeline {
                 echo 'Hello Jenkins'
                 sh 'date'
                 dir('bugtracker-backend') {
-                    go test -v ./...
+                    sh 'go test -v ./...'
                 }
             }
         }
